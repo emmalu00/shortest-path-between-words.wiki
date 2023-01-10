@@ -29,3 +29,10 @@ The program will then run through the command line with the following statement:
 `./proj3 inputFile`
 
 Here, _inputFile_ is the name of an input file (such as words56.txt).
+
+## types.h
+Note that the **_types.h_** file defines the following types:
+* _BOOL_ – represents a boolean type, with true/false values
+* _WORD_NODE_ – will be used in **_project3.c_** to represent a node in a graph
+* _LIST_NODE_ – used by stack and queue to represent a node in a linked data
+structure whose data is a pointer to a WORD_NODE.
