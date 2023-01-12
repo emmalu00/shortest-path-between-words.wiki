@@ -26,7 +26,7 @@ This will produce the executable **_project3.c_**
 
 The program will then run through the command line with the following statement:
 
-`./proj3 inputFile`
+`./project3 inputFile`
 
 Here, _inputFile_ is the name of an input file (such as words56.txt).
 
