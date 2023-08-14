@@ -1,4 +1,4 @@
-## Project Description
+## About
 This program finds the shortest "path" between two words entered as input by the user. In the path, two words can be connected if they are the same length and they contain exactly the same characters in the same positions except for one. For example, _“cat”_ and _“car”_ can be connected since they only differ by the 3rd letter. On the other hand, _“art”_ and _“arts”_ are not connected since they are not the same length. _“vein”_ and _“vine”_ are not connected even though they contain the same letters, as their letters differ in three different positions.
 
 Here is an example output of the program: 
@@ -6,7 +6,7 @@ Here is an example output of the program:
 <img width="270" alt="Screen Shot 2023-08-14 at 2 56 20 PM" src="https://github.com/emmalu00/shortest-path-between-words/assets/106994328/616bd4c9-4515-4ccf-82b1-98b1d0ed9ff8">
 
 
-## Running the Program
+### Running the Program
 The program compiles through the command line with the following statement: 
 
 `make`
@@ -19,7 +19,11 @@ The program will then run through the command line with the following statement:
 
 Here, _inputFile_ is the name of an input file (such as words56.txt).
 
-## Types
+## Code Specifications
+
+**_project3.c_** handles all of the main logic for the program, and user input and output.
+The **_project3.c_** file utilizes **_stack.c_** and **_queue.c_**. 
+
 Note that the **_types.h_** file defines the following types:
 * _BOOL_ – represents a boolean type, with true/false values
 * _WORD_NODE_ – used in **_project3.c_** to represent a node in a graph
