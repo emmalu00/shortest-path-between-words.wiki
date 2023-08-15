@@ -6,13 +6,13 @@ Here is an example output of the program:
 <img width="265" alt="Screen Shot 2023-08-15 at 11 43 35 AM" src="https://github.com/emmalu00/shortest-path-between-words/assets/106994328/c2e4168a-a8b5-4cc2-a7c7-879b6b6d7992">
 
 ## Running the Program
-The program compiles through the command line with the following statement: 
+The program must be compiled through the command line with the following statement:
 
 `make`
 
 This will produce the executable for **_shortestpath.c_**
 
-The program will then run through the command line with the following statement:
+The program must then be run through the command line with the following statement:
 
 `./shortestpath <inputFileName.txt>`
 
